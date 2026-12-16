@@ -1,13 +1,21 @@
-<!-- Gate Protocol 1.1.0 template. At inception Claude fills it in and deletes this comment (gate/GATE_PROTOCOL.md, section 4). -->
+<!-- Gate Protocol 1.2.0 template. SPDX-License-Identifier: GPL-3.0-or-later. At inception Claude fills it in and deletes this comment (GATE/GATE_PROTOCOL.MD, section 4). -->
 # Architecture: <Project name>
 
-**Status**: <date written>; each later change adds its date here in one line. Sections marked *(Decided)* bind every step; *(Open)* items are settled in a design talk first. Parts not yet made are tagged **Planned**, made ones **Built (<gate>)**.
+**Status**: <date written>; each later change adds its date here in one line.
+
+**How to read the tags.** Every statement belongs to one of these:
+- **Decided**: the Owner decided it. It binds every step.
+- **Existing**: the code (or a prototype the Owner has used) already works this way. It carries over unless a design talk changes it.
+- **Proposed**: Claude's suggestion, not agreed. No step may rest on it until it is Decided.
+- **Open**: needs a design talk. All of them are listed in section 11.
+
+Parts of the project are also marked **Planned** or **Built (<gate>)**.
 
 ## 1. Purpose and audience  *(Decided)*
 <What it is, who it is for, what "done" looks like.>
 
 ## 2. Scope and non-goals  *(Decided)*
-<What it does. What it will never do. Good ideas out of scope go to `ideas.md`.>
+<What it does. What it will never do. Good ideas out of scope go to `IDEAS.MD`.>
 
 ## 3. Platform and stack  *(Decided)*
 <Language and standard, engine or framework, libraries with the versions on the Owner's machine. A new dependency needs the Owner's decision.>
@@ -34,7 +42,7 @@
 <Licence files, vendored code, harness config, anything else no step may change.>
 
 ## 10. Detailed design, by area
-<One subsection per area as it is designed (for example "10.1 Saving as built"). Each starts with its date and who decided.>
+<One subsection per area as it is designed (for example "10.1 Saving as built"). Each starts with its date and who decided. Once this file passes about 30 KB, the subsections move to `FEATURE-DESIGNS.MD` under the same numbers, and this section lists them; a section of that file is read only when a gate or a question touches its area.>
 
 ## 11. Open questions
 <Each with the gate or talk that settles it.>
