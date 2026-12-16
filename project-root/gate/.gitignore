@@ -1,0 +1,3 @@
+# Gate Protocol 1.1.0.
+# Evidence files are written by commands during gates and never committed.
+evidence/
